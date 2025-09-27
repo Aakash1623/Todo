@@ -1,0 +1,77 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.outer{
+  height: 100vh;
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.box{
+  height: 200px;
+  width: 200px;
+  background-color: rgba(255, 255, 255, 0.61);
+  border-radius: 12px;
+  box-shadow: 0px 2px 4px;
+}
+.search{
+  height: 30px;
+  background-color: white;
+  border-radius: 6px;
+}
+#btn{
+  height: 30px;
+  border-style: none;
+  background-color: white;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 14px;
+  font-weight: bold;
+
+}
+#btn:hover{
+  background-color: rgb(33, 245, 33);
+  color: white;
+}
+#text{
+  height: 30px;
+  border-style: none;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+.box{
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 10px;
+  
+}
+.ele{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  padding-right: 2px;
+  height: 35px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+}
+.ele:nth-child(2n){
+  background-color: pink;
+}
+.ele:nth-child(2n+1){
+  background-color: rgb(79, 252, 180);
+}
+.ele>button{
+height: 32px;
+border-radius: 6px;
+border-style: none;
+
+}
